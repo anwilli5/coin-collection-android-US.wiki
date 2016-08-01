@@ -24,10 +24,10 @@
 * Fixed a bug with Standing Liberty Quarters where the wrong images were being used
 * Added in the Native American coin images (still waiting on the 2013 image to become available, though)
 * Added support for:
-** Franklin Half Dollars
-** American Eagle Silver Dollars
-** Barber Quarters
-** Barber Half Dollars
+    * Franklin Half Dollars
+    * American Eagle Silver Dollars
+    * Barber Quarters
+    * Barber Half Dollars
 
 ### v1.4.1 - 10/19/2013
 * v1.4 was built with a program to optimize the apps performance (proguard), but this appears to be causing issues with some users.
@@ -36,20 +36,20 @@
 * Adds 2013 coins to all (applicable) collections
 * Minor bug fixes
 * Added support for:
-** Liberty Head Nickels
-** Standing Liberty Quarters
-** Peace Dollars
+    * Liberty Head Nickels
+    * Standing Liberty Quarters
+    * Peace Dollars
 
 ### v1.3 - 10/22/2012
 * Fixed issue with database closing resulting in a 'Force Close'
 * The 'Create Collection' page now scrolls if it doesn't fit the screen
 * Added support for:
-** Indian Head Cents
-** Buffalo Nickels
-** Barber Dimes
-** Walking Liberty Half Dollars
-** Morgan Dollars
-** First Spouse Gold Coins
+    * Indian Head Cents
+    * Buffalo Nickels
+    * Barber Dimes
+    * Walking Liberty Half Dollars
+    * Morgan Dollars
+    * First Spouse Gold Coins
 
 ### v1.2.1 - 3/20/2012
 * Fixed an issue causing the "Opening Database" dialog to not go away
@@ -58,10 +58,10 @@
 * Locking mechanism for collections
 * Fixed many bugs
 * Added support for:
-** 2012 National Park Quarters
-** 2012 Presidentional Dollars
-** 2009 Lincoln Bicentennial Pennies (New collections only)
-** 2004/2005 Westward Journey Nickels (New collections only)
+    * 2012 National Park Quarters
+    * 2012 Presidentional Dollars
+    * 2009 Lincoln Bicentennial Pennies (New collections only)
+    * 2004/2005 Westward Journey Nickels (New collections only)
 
 ### v1.1 - 12/24/2011
 * Added support for Mercury Dimes
