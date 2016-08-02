@@ -27,6 +27,7 @@ The current version only supports U.S. currency, specifically:
 * Peace Dollars
 * American Eagle Silver Dollars
 * First Spouse Gold Coins
+
 ## Release History
 ### v2.2.1 - 2/2/2016
 * Adding in 2016 coins
