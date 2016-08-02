@@ -1,6 +1,33 @@
 # Coin Collection Wiki
+## Overview
+Coin Collection helps users interested in collecting a set of coins keep track of which coins they already have. This comes in handy if you are trying to collect the 50 U.S. State Quarters, for example, and want to check whether the quarter you just got back in change from the vending machine should be highly guarded until it can be placed in your collection.
+The current version only supports U.S. currency, specifically:
+* Lincoln Cents
+* Jefferson Nickels
+* Roosevelt Dimes
+* Washington Quarters
+* Kennedy Half-Dollars
+* State Quarters including D.C. and Territories
+* National Park Quarters
+* Eisenhower Dollars
+* Susan B. Anthony Dollars
+* Sacagawea Dollars
+* Presidential Dollars
+* Indian Head Cents
+* Liberty Head Nickels
+* Buffalo Nickels
+* Barber Dimes
+* Mercury Dimes
+* Barber Quarters
+* Standing Liberty Quarters
+* Barber Half Dollars
+* Walking Liberty Half Dollars
+* Franklin Half Dollars
+* Morgan Dollars
+* Peace Dollars
+* American Eagle Silver Dollars
+* First Spouse Gold Coins
 ## Release History
-
 ### v2.2.1 - 2/2/2016
 * Adding in 2016 coins
 * Collections can now be reordered
