@@ -1,4 +1,3 @@
-# Next Steps
 This page is for brainstorming the future direction of the app
 
 ## User-facing Changes
