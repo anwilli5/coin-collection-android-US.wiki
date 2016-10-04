@@ -8,7 +8,7 @@ Especially for the coin types added many versions back, the app doesn't provide 
 ## Redo the Coin Images
 Android has changed a lot since the app first launched! As such, we should:
 * Add in higher resolution images
-* Consider getting rid of the '_25' images and using image processing instead (ensure scroll performance OK)
+* Consider getting rid of the '_25' images and using image processing instead (ensure scroll performance doesn't suffer too much)
 * Name images based on the set that the coin belongs to (related to the API TODO above)
 ## Integrate with LeakCanary
 ## Do Better Unit Testing
