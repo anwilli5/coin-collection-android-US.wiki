@@ -28,6 +28,9 @@ The current version only supports U.S. currency, specifically:
 * First Spouse Gold Coins
 
 ## Release History
+### v2.2.2 - 10/3/2016
+* Exporting/importing collections on devices running Android 6 and newer now works correctly
+
 ### v2.2.1 - 2/2/2016
 * Adding in 2016 coins
 * Collections can now be reordered
