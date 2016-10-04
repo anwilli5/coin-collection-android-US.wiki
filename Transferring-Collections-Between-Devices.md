@@ -30,4 +30,4 @@ This will import the collections, erasing any existing collections.
 
 # Troubleshooting
 
-* If you copy the 'coin-collection-app-files' folder to Windows before copying it to your new device, there may be permissions issues when trying to import the files onto your new device.
+* If you copy the 'coin-collection-app-files' folder to a Windows computer before copying it to your new device, there may be permissions issues when trying to import the files onto your new device.
