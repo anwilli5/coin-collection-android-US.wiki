@@ -28,6 +28,11 @@ The current version only supports U.S. currency, specifically:
 * First Spouse Gold Coins
 
 ## Release History
+### v2.3.1 - 1/20/2017
+* First release after mostly decoupling the core code from the coin-specific code
+* Fixed an issue where newline characters in the coin note field would break collection import/export.  Switched to using opencsv for importing/exporting, which should be much more robust than our simple implementation
+* Changed some of the coin images to ones known to be licensed properly
+
 ### v2.3 - 1/20/2017
 * Updating the app to include the 2017 coins
 * Fixed an issue where having a comma in the coin note field would break collection import/export
