@@ -28,6 +28,12 @@ The current version only supports U.S. currency, specifically:
 * First Spouse Gold Coins
 
 ## Release History
+### v2.3.3 - 2/12/2018
+* 2018 Penny, Nickel, Dime, Half Dollar, Silver Dollar
+* 5 New National Parks Quarters
+* New Native American Dollar
+* Replacing 2017 Native American Dollar line art with coin image
+
 ### v2.3.1 - 3/18/2017
 * First release after mostly decoupling the core code from the coin-specific code
 * Fixed an issue where newline characters in the coin note field would break collection import/export.  Switched to using opencsv for importing/exporting, which should be much more robust than our simple implementation
