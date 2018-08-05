@@ -4,7 +4,9 @@ Coding Standard: https://source.android.com/source/code-style.html
 
 Commit Message Format: http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
 
-Publishing: https://developer.android.com/distribute/best-practices/launch/launch-checklist
+## Publishing to Google Play Store
+Follow these steps:
+https://developer.android.com/distribute/best-practices/launch/launch-checklist
 
 ## Publishing to Amazon App Store
 Test app by uploading here:
