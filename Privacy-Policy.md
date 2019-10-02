@@ -1,0 +1,1 @@
+Coin Collection doesn't collect any information about the user, or show any ads.
