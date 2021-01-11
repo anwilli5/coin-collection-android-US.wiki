@@ -32,30 +32,44 @@ To contribute changes to the app:
 3. Make a "Pull Request", to request the changes be reviewed for inclusion
    - [See here for more info](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)
 
+## Adding a new type of coin
+To add a new type of coin to the app, following the steps below:
+1. Create the new coin class
+   - Create a new class file in [src/main/java/com/spencerpages/collections/](https://github.com/anwilli5/coin-collection-android-US/tree/master/app/src/main/java/com/spencerpages/collections)
+   - The new class should extend `CollectionInfo`, and implement all required methods
+   - See other coin classes for examples
+   - Make sure to update info such as start date, end date, mints, and years
+2. Add the new class to the `COLLECTION_TYPES` list in [MainApplication.java](https://github.com/anwilli5/coin-collection-android-US/blob/master/app/src/main/java/com/spencerpages/MainApplication.java)
+3. Add a unit test to ensure the correct number of coins are generated
+   - Add the test to [CollectionCreationTests.java](https://github.com/anwilli5/coin-collection-android-US/blob/master/app/src/test/java/CollectionCreationTests.java)
+
 ## Unit testing
 We've created "unit tests" for the app, which tests small pieces of the app to ensure they work properly. These tests can be run via the command line, using the following command:
 ```
 cd path/to/cloned/repo
 ./gradlew testAndroidDebugUnitTest
 ```
+[See these steps for command-line setup](https://developer.android.com/studio/build/building-cmdline)
+
+## Running lint
+Running "lint" performs static code analysis to detect possible issues.  To run lint, run the commands below:
+```
+cd path/to/cloned/repo
+./gradlew lint
+```
+[See these steps for command-line setup](https://developer.android.com/studio/build/building-cmdline)
 
 ## Helpful Links
-Coding Standard: https://source.android.com/source/code-style.html
-
-Commit Message Format: http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
+- [Coding Standard](https://source.android.com/source/code-style.html)
+- [Commit Message Format](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
 
 ## Publishing to Google Play Store
-Follow these steps:
-https://developer.android.com/distribute/best-practices/launch/launch-checklist
+[Follow these steps](https://developer.android.com/distribute/best-practices/launch/launch-checklist)
 
 ## Publishing to Amazon App Store
-Test app by uploading here:
-https://developer.amazon.com/app-testing-service
-
+1. [Test app by uploading here](https://developer.amazon.com/app-testing-service)
+2. [Submit the new app version](https://developer.amazon.com/docs/app-submission/submitting-apps-to-amazon-appstore.html)
 Follow these steps:
-https://developer.amazon.com/docs/app-submission/submitting-apps-to-amazon-appstore.html
-
-Updating app steps:
-https://developer.amazon.com/docs/app-submission/update-published-app.html
+3. [Follow these steps to update an existing app](https://developer.amazon.com/docs/app-submission/update-published-app.html)
 
 The "AndroidRelease" build variant is for release to the Android App Store and "AmazonRelease" build variant is for release to the Kindle App Store.
