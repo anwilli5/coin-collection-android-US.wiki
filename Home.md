@@ -28,6 +28,8 @@ The current version only supports U.S. currency, specifically:
 * First Spouse Gold Coins
 * American Innovation Dollars
 
+This app is available for free on the [Google Play App Store](https://play.google.com/store/apps/details?id=com.spencerpages)
+
 ## Release History
 ### v2.3.3 - 2/12/2018
 * 2018 Penny, Nickel, Dime, Half Dollar, Silver Dollar
