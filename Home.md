@@ -5,12 +5,12 @@ The current version only supports U.S. currency, specifically:
 * Jefferson Nickels
 * Roosevelt Dimes
 * Washington Quarters
-* Kennedy Half-Dollars
-* State Quarters including D.C. and Territories
+* State Quarters, including D.C. and Territories
 * National Park Quarters
+* Kennedy Half-Dollars
 * Eisenhower Dollars
 * Susan B. Anthony Dollars
-* Sacagawea Dollars
+* Sacagawea/Native American Dollars
 * Presidential Dollars
 * Indian Head Cents
 * Liberty Head Nickels
@@ -26,6 +26,7 @@ The current version only supports U.S. currency, specifically:
 * Peace Dollars
 * American Eagle Silver Dollars
 * First Spouse Gold Coins
+* American Innovation Dollars
 
 ## Release History
 ### v2.3.3 - 2/12/2018
