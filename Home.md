@@ -32,7 +32,7 @@ This app is available for free on the [Google Play App Store](https://play.googl
 
 See the following for more details about using the app:
 * [Using the App](https://github.com/anwilli5/coin-collection-android-US/wiki/Using-the-App)
-* [Transferring Collections Between Devices](#Transferring-Collections-Between-Devices)
+* [Transferring Collections Between Devices](https://github.com/anwilli5/coin-collection-android-US/wiki/Transferring-Collections-Between-Devices)
 
 ## Release History
 ### v2.3.3 - 2/12/2018
