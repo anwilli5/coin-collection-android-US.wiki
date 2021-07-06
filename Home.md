@@ -31,7 +31,7 @@ The current version only supports U.S. currency, specifically:
 This app is available for free on the [Google Play App Store](https://play.google.com/store/apps/details?id=com.spencerpages)
 
 See the following for more details about using the app:
-* [Using the App](#Using-the-App)
+* [Using the App](https://github.com/anwilli5/coin-collection-android-US/wiki/Using-the-App)
 * [Transferring Collections Between Devices](#Transferring-Collections-Between-Devices)
 
 ## Release History
